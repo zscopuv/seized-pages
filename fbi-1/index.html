@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domain seized by FBI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a1f3d;
+            color: #e0e0e0;
+            font-family: Arial, Helvetica, sans-serif;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 12px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1020px;
+            padding: 40px 25px;
+            border: 1px solid #1e4d8c;
+            background: rgba(10, 31, 61, 0.95);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+        }
+
+        .fbi-header {
+            color: #ffffff;
+            font-size: clamp(26px, 7vw, 42px);
+            font-weight: 900;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .seal img {
+            width: clamp(130px, 32vw, 200px);
+            height: auto;
+            margin: 20px 0 30px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: clamp(21px, 5.5vw, 28px);
+            margin-bottom: 20px;
+        }
+
+        .warning {
+            color: #ffdddd;
+            font-size: clamp(1.05em, 4.2vw, 1.32em);
+            font-weight: bold;
+            max-width: 700px;
+            margin: 0 auto 25px;
+        }
+
+        .content {
+            max-width: 680px;
+            text-align: left;
+            font-size: clamp(1.0em, 3.7vw, 1.08em);
+            line-height: 1.65;
+        }
+
+        ul {
+            padding-left: 28px;
+            margin: 18px 0;
+        }
+
+        .see-more {
+            margin: 25px 0;
+            padding: 12px 28px;
+            background: #1e4d8c;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.05em;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .see-more:hover {
+            background: #2a6ab8;
+        }
+
+        .details {
+            display: none;
+            max-width: 680px;
+            text-align: left;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(30, 77, 140, 0.2);
+            border: 1px solid #1e4d8c;
+            border-radius: 6px;
+            font-size: 0.98em;
+        }
+
+        .details.show {
+            display: block;
+        }
+
+        .footer {
+            color: #a0b0cc;
+            font-size: 0.94em;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #1e4d8c;
+            width: 100%;
+            text-align: center;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="fbi-header">FEDERAL BUREAU OF INVESTIGATION</div>
+        
+        <div class="seal">
+            <img src="./seal.png" alt="FBI Seal">
+        </div>
+
+        <h1>THIS DOMAIN HAS BEEN SEIZED</h1>
+        
+        <p class="warning">
+            Pursuant to a seizure warrant issued by a United States District Court
+        </p>
+
+        <div class="content">
+            <p>This website has been seized by the Federal Bureau of Investigation as part of an ongoing criminal investigation into cyber-enabled fraud and unauthorized computer access.</p>
+            
+            <p>The domain <strong>radecek.lol</strong> was allegedly used to facilitate violations of United States federal law, including:</p>
+            
+            <ul>
+                <li><strong>18 U.S.C. § 1030</strong> — Computer Fraud and Abuse Act (unauthorized access to protected computers and obtaining sensitive information)</li>
+                <li><strong>18 U.S.C. § 1343</strong> — Wire Fraud (using electronic communications to execute schemes to defraud)</li>
+                <li><strong>18 U.S.C. § 1029</strong> — Fraud and Related Activity in Connection with Access Devices</li>
+                <li><strong>18 U.S.C. § 2323</strong> — Criminal Forfeiture (property used in or derived from criminal offenses)</li>
+            </ul>
+
+            <button class="see-more" onclick="toggleDetails()">SEE MORE DETAILS &amp; STATUTES</button>
+            
+            <div id="details" class="details">
+                <h3 style="margin-bottom: 15px; color: #ffdddd;">Statutory Violations</h3>
+                <p><strong>18 U.S.C. § 1030 (CFAA)</strong><br>
+                Knowingly accessing a computer without authorization or exceeding authorized access, and obtaining information or causing damage. 
+                <a href="https://www.law.cornell.edu/uscode/text/18/1030" target="_blank" style="color: #4da6ff;">View full text →</a></p>
+                
+                <p><strong>18 U.S.C. § 1343 (Wire Fraud)</strong><br>
+                Devising a scheme to defraud and using interstate wire communications (including the internet) to execute it.
+                <a href="https://www.law.cornell.edu/uscode/text/18/1343" target="_blank" style="color: #4da6ff;">View full text →</a></p>
+                
+                <p><strong>18 U.S.C. § 1029</strong><br>
+                Fraud involving access devices, such as unauthorized use of credit cards, account numbers, or other means of identification.
+                <a href="https://www.law.cornell.edu/uscode/text/18/1029" target="_blank" style="color: #4da6ff;">View full text →</a></p>
+                
+                <p><strong>18 U.S.C. § 2323</strong><br>
+                Forfeiture of property involved in or traceable to the criminal violations above.
+                <a href="https://www.law.cornell.edu/uscode/text/18/2323" target="_blank" style="color: #4da6ff;">View full text →</a></p>
+                
+                <p style="margin-top: 15px; font-size: 0.95em; color: #a0b0cc;">
+                    These violations are commonly associated with cyber fraud operations involving phishing, data theft, and illicit online schemes.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>United States Department of Justice</strong><br>
+            Federal Bureau of Investigation • Washington, D.C.</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleDetails() {
+            const details = document.getElementById('details');
+            details.classList.toggle('show');
+            
+            const btn = document.querySelector('.see-more');
+            if (details.classList.contains('show')) {
+                btn.textContent = 'HIDE DETAILS';
+            } else {
+                btn.textContent = 'SEE MORE DETAILS & STATUTES';
+            }
+        }
+    </script>
+</body>
+</html>
